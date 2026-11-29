@@ -1,6 +1,6 @@
-# Khushboo Saini — Portfolio
+# Buildfolio — Khushboo Saini Portfolio
 
-A responsive, dark creative developer portfolio built with React, Vite, Tailwind CSS v4, Framer Motion and Lucide icons.
+Buildfolio is a responsive, dark creative developer portfolio built with React, Vite, Tailwind CSS v4, Framer Motion and Lucide icons.
 
 ## Run locally
 

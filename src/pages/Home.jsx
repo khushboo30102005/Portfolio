@@ -19,8 +19,8 @@ const featured = {
 }
 
 const projects = [
-  { number: '02', name: 'Aven — AI Assistant', type: 'AI / LLM application', description: 'An experimental assistant exploring tool use, conversational workflows and practical AI features with a Python-based stack.', stack: ['Python', 'LangChain', 'LangGraph', 'Hugging Face'], highlight: 'Tool-using conversational assistant', link: 'https://github.com/khushboo30102005', label: 'Explore GitHub' },
-  { number: '03', name: 'Rock One Solutions Website', type: 'Web development', description: 'Contributing to a business website and content workflow, with attention to responsive presentation and clear service communication.', stack: ['JavaScript', 'React', 'Web UI', 'SEO content'], highlight: 'Real-world team collaboration', link: 'https://rockonesolutions.com/', label: 'View website' },
+  { number: '02', name: 'Aven — AI Assistant', type: 'AI · LLM application', description: 'An experimental AI assistant exploring conversational workflows, tool calling and practical problem-solving with a Python-based stack.', stack: ['Python', 'LangChain', 'LangGraph', 'Hugging Face'], highlight: 'Learning agentic AI through implementation', link: 'https://github.com/khushboo30102005', label: 'Explore GitHub' },
+  { number: '03', name: 'Rock One Solutions Website', type: 'Professional · Web development', description: 'A company website presenting technology services through a clear, responsive and business-focused digital experience. Contributing to website development and technical blog content as part of a collaborative team.', stack: ['JavaScript', 'React', 'Responsive UI', 'Technical writing'], highlight: 'Real-world team collaboration', link: 'https://github.com/khushboo30102005/Rock-One-Solutions', label: 'View repository' },
 ]
 
 const fade = { hidden: { opacity: 0, y: 22 }, visible: { opacity: 1, y: 0, transition: { duration: .6, ease: 'easeOut' } } }
@@ -32,7 +32,7 @@ export default function Home() {
   const nav = [['About', '#about'], ['Skills', '#skills'], ['Projects', '#projects'], ['Experience', '#experience'], ['Contact', '#contact']]
   return <div className="site-shell">
     <div className="ambient ambient-one"/><div className="ambient ambient-two"/>
-    <header className="topbar"><a className="brand" href="#home" onClick={closeMenu}><span className="brand-mark">K<span>.</span></span><span>KHUSHBOO <i>SAINI</i></span></a>
+    <header className="topbar"><a className="brand" href="#home" onClick={closeMenu}><span className="brand-mark">K<span>.</span></span><span>BUILDFOLIO <i>BY KHUSHBOO</i></span></a>
       <nav className={menuOpen ? 'nav-links open' : 'nav-links'}>{nav.map(([label, href]) => <a key={label} href={href} onClick={closeMenu}>{label}</a>)}<a className="nav-cta" href="#contact" onClick={closeMenu}>Let's talk <ArrowUpRight size={16}/></a></nav>
       <button className="menu-toggle" onClick={() => setMenuOpen(!menuOpen)} aria-label="Toggle navigation">{menuOpen ? <X/> : <Menu/>}</button>
     </header>
@@ -51,7 +51,7 @@ export default function Home() {
           <div className="art-grid"/><div className="orbit orbit-a"/><div className="orbit orbit-b"/><div className="art-core"><span className="core-k">K<span>.</span></span><span className="core-caption">BUILD · LEARN · CREATE</span></div>
           <div className="floating-card card-code"><div className="card-dots"><i/><i/><i/></div><code><b>const</b> mindset = <em>"keep building"</em>;</code><span className="code-cursor"/></div>
           <div className="floating-card card-stack"><span className="stack-label">CURRENT FOCUS</span><strong>Full-stack + AI</strong><span className="stack-mini">Curiosity-led development</span></div>
-          <div className="art-index">PORTFOLIO / 2026</div>
+          <div className="art-index">BUILDFOLIO / 2026</div>
         </motion.div>
         <a className="scroll-cue" href="#about"><span/> SCROLL TO EXPLORE</a>
       </section>
@@ -99,6 +99,6 @@ export default function Home() {
 
       <section className="contact-section" id="contact"><div className="section-wrap contact-inner"><div><span className="eyebrow">05 / HAVE A PROJECT IN MIND?</span><h2>Let's make something<br/><span className="gradient-text">meaningful.</span></h2><p>I'm always happy to connect, exchange ideas, and explore opportunities to build and learn together.</p></div><div className="contact-actions"><a className="button button-primary" href="mailto:khushboo30102005@gmail.com">Say hello <Mail size={18}/></a><a href="https://github.com/khushboo30102005" target="_blank" rel="noreferrer"><Github size={18}/> GitHub <ArrowUpRight size={14}/></a><a href="https://www.linkedin.com/in/khushboo-saini-819241389/" target="_blank" rel="noreferrer"><Linkedin size={18}/> LinkedIn <ArrowUpRight size={14}/></a></div></div></section>
     </main>
-    <footer className="footer section-wrap"><a className="brand" href="#home"><span className="brand-mark">K<span>.</span></span><span>KHUSHBOO <i>SAINI</i></span></a><span>Designed & built with curiosity <span className="footer-heart">✳</span></span><span>© {new Date().getFullYear()} Khushboo Saini</span></footer>
+    <footer className="footer section-wrap"><a className="brand" href="#home"><span className="brand-mark">K<span>.</span></span><span>BUILDFOLIO <i>BY KHUSHBOO</i></span></a><span>Designed & built with curiosity <span className="footer-heart">✳</span></span><span>© {new Date().getFullYear()} Khushboo Saini</span></footer>
   </div>
 }

@@ -1,0 +1,53 @@
+/* SFECAPP case study: one short page. */
+.case ul{list-style:none;margin:0;padding:0}
+.case-top{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-top:118px}
+.back{display:flex;align-items:center;gap:9px;padding:10px 15px;border:1px solid var(--line);border-radius:8px;font-size:14px;font-weight:700}
+.back:hover{color:var(--accent);border-color:rgba(183,243,107,.5)}
+.live{display:flex;align-items:center;gap:9px;font-size:14.5px;color:var(--accent)}
+.live i{width:8px;height:8px;border-radius:50%;background:var(--accent);box-shadow:0 0 12px var(--accent)}
+
+.case-title{padding:52px 0 56px;border-bottom:1px solid var(--line)}
+.case-title ul{display:flex;flex-wrap:wrap;gap:8px}
+.case-title li{font-size:13px;padding:6px 12px;border:1px solid var(--line);border-radius:6px;color:#c0c0ca}
+.home .case-title h1{font-size:clamp(58px,8vw,104px);line-height:1.02;margin:26px 0 8px}
+.case-title .sub{color:var(--accent);font-size:17px;margin:0 0 22px}
+.case-title .quote{font:italic 400 clamp(20px,2.2vw,27px)/1.5 'Fraunces',Georgia,serif;color:#d6d6de;max-width:580px;margin:0}
+
+.case-grid{display:grid;grid-template-columns:340px 1fr;gap:32px;align-items:start;padding:52px 0 60px}
+.case-grid aside,.story{display:grid;gap:24px}
+.panel{padding:30px;border:1px solid var(--line);border-radius:16px;background:#0f1017}
+.home .panel h2{font-size:27px;margin-bottom:12px}
+.panel p{margin:0;font-size:16.5px;line-height:1.75;color:var(--dim)}
+.emblem-card{text-align:center;background:radial-gradient(circle at 50% 32%,rgba(183,243,107,.13),transparent 62%),#0f1017}
+.emblem-card p{font-size:14.5px}
+.emblem{width:100%;max-width:220px;margin:0 auto 22px;fill:none;stroke:#b7f36b;stroke-width:1.5}
+.emblem .ring{stroke-opacity:.22}.emblem .faint{stroke-dasharray:3 7}
+.emblem .countdown{stroke-opacity:1;stroke-width:3;stroke-dasharray:603;transform:rotate(-90deg);transform-origin:center;animation:countdown 9s linear infinite}
+.emblem .orbit{transform-origin:110px 110px;animation:spin 18s linear infinite}
+.emblem .upright path{fill:#12141c}
+.emblem .cloud{fill:rgba(183,243,107,.14);stroke-width:2}
+@keyframes countdown{from{stroke-dashoffset:0}to{stroke-dashoffset:603}}
+@keyframes spin{to{transform:rotate(360deg)}}
+.checks{display:grid;gap:14px}
+.checks li{display:flex;gap:11px;font-size:14.5px;line-height:1.65;color:var(--dim)}
+.checks svg{flex:none;color:var(--accent);margin-top:3px}
+.case-actions{display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px}
+.case-actions button{cursor:pointer}
+
+.more{border-top:1px solid var(--line);padding:44px 0 80px}
+.home .more h2{font-size:28px;margin-bottom:22px}
+.more>div{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.more a{display:grid;grid-template-columns:1fr auto;gap:4px 16px;align-items:center;padding:20px 24px;transition:border-color .2s}
+.more a:hover{border-color:rgba(183,243,107,.5)}
+.more a span{font-size:13.5px;color:var(--dim)}
+.more a strong{font:500 23px 'Fraunces',Georgia,serif;grid-column:1}
+.more a svg{grid-area:1/2/3/3;color:var(--accent)}
+
+.video-dialog{position:fixed;width:min(1100px,calc(100% - 32px));max-height:calc(100vh - 32px);margin:auto;padding:52px 18px 18px;border:1px solid var(--line);border-radius:18px;background:#0b0c11;color:inherit}
+.video-dialog::backdrop{background:rgba(3,4,8,.82);backdrop-filter:blur(6px)}
+.video-dialog .close{position:absolute;top:10px;right:14px;background:none;border:0;cursor:pointer}
+
+@media (max-width:899px){.case-grid{grid-template-columns:1fr}.story{order:-1}}
+@media (max-width:720px){.case-top{padding-top:92px}.more>div{grid-template-columns:1fr}.panel{padding:22px}}
+.video-dialog .walkthrough{align-items:start}
+.video-dialog .video-frame,.video-dialog video{height:auto;aspect-ratio:16/9;align-self:start}

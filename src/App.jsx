@@ -18,7 +18,7 @@ export default function App() {
       const id = window.location.hash.slice(1)
       // wait for the home page to mount, then jump to the requested section
       requestAnimationFrame(() => {
-        const el = id && document.getElementById(id)
+        const el = id && !id.startsWith('/') && document.getElementById(id)
         if (el) el.scrollIntoView()
         else window.scrollTo(0, 0)
       })

@@ -18,13 +18,9 @@ npm run build
 npm run preview
 ```
 
-## Personalize before publishing
+## Edit the content
 
-1. In `src/App.jsx`, replace `YOUR_EMAIL@example.com` with the email address you want to publish.
-2. Replace the LinkedIn placeholder (`https://www.linkedin.com/`) with your exact profile URL.
-3. Review the project descriptions, especially Aven and Rock One Solutions, and add live demo links where available.
-4. Confirm the internship date/status and education details are still accurate before publishing.
-5. Add a downloadable resume link if you want one.
+Home page sections live in `src/home/` (one file per section); the SFECAPP project page is `src/pages/Sfecapp.jsx`.
 
 ## Deploy
 

@@ -1,11 +1,16 @@
 import { useEffect, useState } from 'react'
 import Home from './pages/Home.jsx'
 import Sfecapp from './pages/Sfecapp.jsx'
+import WhatsappBot from './pages/WhatsappBot.jsx'
 
 // Tiny hash router so the site stays 100% static (works on Vercel, Netlify, GitHub Pages…)
-//   #/projects/sfecapp  -> project case-study page
+//   #/projects/<name>   -> project case-study page
 //   anything else       -> home page (#about, #skills … still work as anchors)
-const parse = () => (window.location.hash.startsWith('#/projects/sfecapp') ? 'sfecapp' : 'home')
+const pages = { sfecapp: Sfecapp, 'whatsapp-bot': WhatsappBot }
+const parse = () => {
+  const name = window.location.hash.split('#/projects/')[1]
+  return Object.hasOwn(pages, name ?? '') ? name : 'home'
+}
 
 export default function App() {
   const [route, setRoute] = useState(parse)
@@ -14,7 +19,7 @@ export default function App() {
     const onChange = () => {
       const next = parse()
       setRoute(next)
-      if (next === 'sfecapp') return window.scrollTo(0, 0)
+      if (next !== 'home') return window.scrollTo(0, 0)
       const id = window.location.hash.slice(1)
       // wait for the home page to mount, then jump to the requested section
       requestAnimationFrame(() => {
@@ -27,5 +32,6 @@ export default function App() {
     return () => window.removeEventListener('hashchange', onChange)
   }, [])
 
-  return route === 'sfecapp' ? <Sfecapp /> : <Home />
+  const Page = pages[route] || Home
+  return <Page />
 }

@@ -2,6 +2,7 @@ import { useEffect, useLayoutEffect, useRef, useState } from 'react'
 import { motion, useScroll, useTransform } from 'framer-motion'
 import { ArrowUpRight, Play } from 'lucide-react'
 import { img, LIVE_URL } from '../sfecapp/data.js'
+import Chat from '../bot/Chat.jsx'
 
 const AvenArt = () => <svg viewBox="0 0 420 320" className="art" role="img" aria-label="Diagram of an assistant choosing between tools">
   <g className="wires"><path d="M70 160H170M250 140L330 70M250 160H340M250 180L330 250M210 200C200 290 90 270 70 185"/></g>
@@ -17,8 +18,11 @@ const SiteArt = () => <svg viewBox="0 0 420 320" className="art" role="img" aria
   {[56,162,268].map((x,i) => <rect key={x} className={`block b${i+1}`} x={x} y="212" width="98" height="56" rx="8"/>)}
 </svg>
 
+const BotArt = () => <a href="#/projects/whatsapp-bot" className="bot-peek" aria-label="Open the WhatsApp Order Bot case study"><Chat limit={4}/></a>
+
 const projects = [
   { name: 'SFECAPP', kind: 'Cloud drive, live', text: 'A secure drive with per-user storage limits, file sharing, temporary workspaces that clean up after themselves, AI file insights and verified Premium payments.', stack: ['React 19', 'Node.js', 'Express 5', 'MongoDB', 'Redis', 'Backblaze B2', 'Razorpay'] },
+  { name: 'WhatsApp Order Bot', kind: 'AI automation, working prototype', text: 'A restaurant assistant on WhatsApp. Customers see the menu, ask questions and order in plain messages, and an AI agent replies for the staff.', stack: ['n8n', 'WhatsApp Cloud API', 'Google Gemini', 'Google Sheets'], Art: BotArt, link: '#/projects/whatsapp-bot', label: 'View case study', internal: true },
   { name: 'Aven', kind: 'AI assistant, experimental', text: 'An assistant for exploring conversational workflows, tool calling and practical problem-solving on a Python stack.', stack: ['Python', 'LangChain', 'LangGraph', 'Hugging Face'], Art: AvenArt, link: 'https://github.com/khushboo30102005', label: 'Explore GitHub' },
   { name: 'Rock One Solutions', kind: 'Company website, team project', text: 'A responsive website presenting technology services. I contribute to its development and write technical blog content with the team.', stack: ['JavaScript', 'React', 'Responsive UI', 'Technical writing'], Art: SiteArt, link: 'https://github.com/khushboo30102005/Rock-One-Solutions', label: 'View repository' },
 ]
@@ -66,7 +70,7 @@ export default function Work() {
             <p className="kind">{p.kind}</p><h3>{p.name}</h3><p>{p.text}</p>
             <ul>{p.stack.map(s => <li key={s}>{s}</li>)}</ul>
             <div className="actions">{Art
-              ? <a className="button button-quiet" href={p.link} target="_blank" rel="noreferrer">{p.label} <ArrowUpRight size={17}/></a>
+              ? p.internal ? <a className="button button-primary" href={p.link}>{p.label}</a> : <a className="button button-quiet" href={p.link} target="_blank" rel="noreferrer">{p.label} <ArrowUpRight size={17}/></a>
               : <><a className="button button-primary" href="#/projects/sfecapp">View case study</a><a className="button button-quiet" href={LIVE_URL} target="_blank" rel="noreferrer">Open live app <ArrowUpRight size={17}/></a></>}</div>
           </div>
         </article>)}

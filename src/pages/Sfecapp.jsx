@@ -19,6 +19,7 @@ const story = [
 ]
 
 const others = [
+  { dir: 'WhatsApp Order Bot', note: 'AI automation', href: '#/projects/whatsapp-bot' },
   { dir: 'Aven', note: 'AI assistant', href: 'https://github.com/khushboo30102005' },
   { dir: 'Rock One Solutions', note: 'Company website', href: 'https://github.com/khushboo30102005/Rock-One-Solutions' },
 ]
@@ -74,7 +75,7 @@ export default function Sfecapp() {
 
       <nav className="more" aria-label="Other projects">
         <h2>More projects</h2>
-        <div>{others.map(o => <a className="panel" key={o.dir} href={o.href} target="_blank" rel="noreferrer"><span>{o.note}</span><strong>{o.dir}</strong><ArrowRight size={18}/></a>)}</div>
+        <div>{others.map(o => <a className="panel" key={o.dir} href={o.href} {...(o.href.startsWith('#') ? {} : { target: '_blank', rel: 'noreferrer' })}><span>{o.note}</span><strong>{o.dir}</strong><ArrowRight size={18}/></a>)}</div>
       </nav>
     </main>
 

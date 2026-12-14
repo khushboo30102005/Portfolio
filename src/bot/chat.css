@@ -2,7 +2,7 @@
 .chat-head{display:flex;align-items:center;gap:12px;padding:15px 18px;background:#12181a;border-bottom:1px solid var(--line)}
 .chat-head i{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;font-style:normal;font-weight:800;background:var(--accent);color:#10120d}
 .chat-head span{display:grid}.chat-head strong{font-size:15px}.chat-head small{font-size:12.5px;color:var(--accent)}
-.chat-body{display:flex;flex-direction:column;gap:9px;padding:16px;height:460px;overflow:auto}
+.chat-body{display:flex;flex-direction:column;gap:9px;padding:16px;height:460px;overflow:auto;scrollbar-width:thin;scrollbar-color:#2c383b transparent}
 .chat .bubble{margin:0;align-self:flex-start;max-width:84%;flex:none;padding:10px 13px;border-radius:4px 14px 14px 14px;background:#1d2426;color:#e6e6ea;font-size:13.5px;line-height:1.55;white-space:pre-line}
 .chat .bubble.me{align-self:flex-end;border-radius:14px 4px 14px 14px;background:#14493a}
 .bot-peek{display:flex;justify-content:center;width:100%}

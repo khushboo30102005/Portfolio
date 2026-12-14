@@ -18,7 +18,7 @@ const steps = [
 const features = [
   'Shows the menu with the quantity left, read from a Google Sheet.',
   'Answers restaurant questions such as timings, location, delivery and offers from an FAQ sheet.',
-  'Collects name, dish and quantity to take an order.',
+  'Collects name, dish and quantity, then confirms the order in the chat.',
   'Remembers the conversation, so "Chole Bhature" is understood as an order choice.',
 ]
 

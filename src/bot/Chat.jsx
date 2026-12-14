@@ -12,6 +12,9 @@ const messages = [
   { me: true, text: 'Chole Bhature' },
   { text: 'Great choice! 😋\nCan you please tell me your name and the quantity you’d like to order?' },
   { me: true, text: 'my name is khushboo and order 1 plate' },
+  { text: 'Your order for Chole Bhature (x1) is confirmed ✅\nThank you, Khushboo! It will be ready soon. 🍽️✨' },
+  { me: true, text: 'okay thanks' },
+  { text: 'You’re welcome! 😊\nLet me know if you need anything else. Have a great meal! 🍽️✨' },
 ]
 
 export default function Chat({ limit = messages.length }) {

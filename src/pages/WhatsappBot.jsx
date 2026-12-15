@@ -67,7 +67,6 @@ export default function WhatsappBot() {
         <h2>More projects</h2>
         <div>
           <a className="panel" href="#/projects/sfecapp"><span>Cloud drive</span><strong>SFECAPP</strong><ArrowRight size={18}/></a>
-          <a className="panel" href="https://github.com/khushboo30102005/Rock-One-Solutions" target="_blank" rel="noreferrer"><span>Company website</span><strong>Rock One Solutions</strong><ArrowRight size={18}/></a>
         </div>
       </nav>
     </main>

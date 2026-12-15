@@ -10,21 +10,12 @@ const AvenArt = () => <svg viewBox="0 0 420 320" className="art" role="img" aria
   <circle cx="210" cy="160" r="46" className="node core"/><text x="210" y="166" className="core-t">Aven</text>
 </svg>
 
-const SiteArt = () => <svg viewBox="0 0 420 320" className="art" role="img" aria-label="Sketch of a website being assembled">
-  <rect x="30" y="30" width="360" height="260" rx="14" className="node"/><path className="wires solid" d="M30 74H390"/>
-  {[56,76,96].map(x => <circle key={x} cx={x} cy="52" r="5" className="dot"/>)}
-  <rect className="block b1" x="56" y="96" width="190" height="22" rx="5"/><rect className="block b2" x="56" y="130" width="150" height="12" rx="4"/>
-  <rect className="block b3 lime" x="56" y="160" width="84" height="28" rx="6"/><rect className="block b2" x="264" y="96" width="102" height="92" rx="8"/>
-  {[56,162,268].map((x,i) => <rect key={x} className={`block b${i+1}`} x={x} y="212" width="98" height="56" rx="8"/>)}
-</svg>
-
 const BotArt = () => <a href="#/projects/whatsapp-bot" className="bot-peek" aria-label="Open the WhatsApp Order Bot case study"><Chat limit={4}/></a>
 
 const projects = [
   { name: 'SFECAPP', kind: 'Cloud drive, live', text: 'A secure drive with per-user storage limits, file sharing, temporary workspaces that clean up after themselves, AI file insights and verified Premium payments.', stack: ['React 19', 'Node.js', 'Express 5', 'MongoDB', 'Redis', 'Backblaze B2', 'Razorpay'] },
   { name: 'WhatsApp Order Bot', kind: 'AI automation, working prototype', text: 'A restaurant assistant on WhatsApp. Customers see the menu, ask questions and order in plain messages, and an AI agent replies for the staff.', stack: ['n8n', 'WhatsApp Cloud API', 'Google Gemini', 'Google Sheets'], Art: BotArt, link: '#/projects/whatsapp-bot', label: 'View case study', internal: true },
   { name: 'Aven', kind: 'AI assistant, experimental', text: 'An assistant for exploring conversational workflows, tool calling and practical problem-solving on a Python stack.', stack: ['Python', 'LangChain', 'LangGraph', 'Hugging Face'], Art: AvenArt, link: 'https://github.com/khushboo30102005', label: 'Explore GitHub' },
-  { name: 'Rock One Solutions', kind: 'Company website, team project', text: 'A responsive website presenting technology services. I contribute to its development and write technical blog content with the team.', stack: ['JavaScript', 'React', 'Responsive UI', 'Technical writing'], Art: SiteArt, link: 'https://github.com/khushboo30102005/Rock-One-Solutions', label: 'View repository' },
 ]
 
 const pinnable = () => window.matchMedia('(min-width: 900px) and (min-height: 640px) and (prefers-reduced-motion: no-preference)').matches

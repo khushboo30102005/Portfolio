@@ -21,7 +21,6 @@ const story = [
 const others = [
   { dir: 'WhatsApp Order Bot', note: 'AI automation', href: '#/projects/whatsapp-bot' },
   { dir: 'Aven', note: 'AI assistant', href: 'https://github.com/khushboo30102005' },
-  { dir: 'Rock One Solutions', note: 'Company website', href: 'https://github.com/khushboo30102005/Rock-One-Solutions' },
 ]
 
 // Emblem: files circling a drive, inside a ring that counts down like a temporary workspace.

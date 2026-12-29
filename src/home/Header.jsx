@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react'
 import { Menu, X } from 'lucide-react'
 
-const nav = [['About', 'about'], ['Skills', 'skills'], ['Work', 'projects'], ['Journey', 'experience'], ['Contact', 'contact']]
+const nav = [['About', 'about'], ['Skills', 'skills'], ['Work', 'projects'], ['Journey', 'experience'], ['Certificates', 'certificates'], ['Contact', 'contact']]
 
 export default function Header({ current }) {
   const [open, setOpen] = useState(false)

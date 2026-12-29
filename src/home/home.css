@@ -124,6 +124,19 @@
 .journey ul{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0;padding:0}
 .journey ul li{font-size:12.5px;padding:5px 11px;border:1px solid var(--line);border-radius:99px;color:#c0c0ca}
 
+.certs{display:grid;grid-template-columns:repeat(2,1fr);gap:40px}
+.cert{display:flex;flex-direction:column;padding:18px 18px 26px;border:1px solid var(--line);border-radius:18px;background:#101117;transition:border-color .3s,box-shadow .3s}
+.cert:hover,.cert:focus-within{border-color:rgba(183,243,107,.45);box-shadow:0 0 44px rgba(183,243,107,.08)}
+.cert-shot{position:relative;display:block;width:100%;aspect-ratio:7/5;padding:0;margin-bottom:22px;border:0;border-radius:10px;overflow:hidden;background:#fff}
+.cert-shot img{display:block;width:100%;height:100%;object-fit:contain}
+.cert-shot span{position:absolute;right:12px;top:12px;display:flex;align-items:center;gap:8px;padding:9px 14px;border-radius:99px;background:rgba(9,9,11,.88);color:var(--accent);font-size:13.5px;font-weight:700}
+.cert .kind,.cert h3{padding:0 8px}
+.home .cert h3{font-size:27px;line-height:1.25}
+.cert-view{margin:auto;padding:0;border:0;background:none;max-width:min(1100px,94vw);max-height:92vh;overflow:visible}
+.cert-view::backdrop{background:rgba(5,6,10,.88);backdrop-filter:blur(6px)}
+.cert-view img{display:block;width:auto;height:auto;max-width:100%;max-height:86vh;border-radius:10px}
+.cert-view button{position:absolute;top:10px;right:10px;display:grid;place-items:center;width:40px;height:40px;border:0;border-radius:50%;background:#09090b;color:var(--accent)}
+
 .h-contact{border-top:1px solid var(--line);background:radial-gradient(ellipse at 80% 100%,rgba(183,243,107,.09),transparent 55%)}
 .contact-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:72px;align-items:start}
 .lead{font-size:18px;line-height:1.75;color:var(--dim);max-width:480px;margin:24px 0 34px}
@@ -142,7 +155,11 @@
 @media (max-width:899px){
   .slide,.contact-grid{grid-template-columns:1fr;gap:34px}
   .principles{grid-template-columns:1fr;margin-top:60px}
+  .certs{grid-template-columns:1fr;gap:24px}
   .tower-panel{grid-template-columns:1fr;gap:10px;min-height:140px}
+}
+@media (min-width:721px) and (max-width:899px){
+  .h-nav{gap:18px}.h-nav a{font-size:15px}
 }
 @media (max-width:823px){
   .journey ol>li{width:auto;margin-left:46px}

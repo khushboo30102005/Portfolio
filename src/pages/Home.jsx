@@ -7,6 +7,7 @@ import Statement from '../home/Statement.jsx'
 import Towers from '../home/Towers.jsx'
 import Work from '../home/Work.jsx'
 import Journey from '../home/Journey.jsx'
+import Certificates from '../home/Certificates.jsx'
 import Contact from '../home/Contact.jsx'
 import '../home/home.css'
 
@@ -49,6 +50,11 @@ export default function Home() {
       <section className="h-section h-journey" id="experience">
         <span className="ghost" aria-hidden="true">Journey</span>
         <div className="h-wrap"><div className="h-head"><h2>Floor by floor</h2><p>Education and experience so far.</p></div><Journey/></div>
+      </section>
+
+      <section className="h-wrap h-section" id="certificates">
+        <div className="h-head"><h2>Certificates</h2><p>Courses I've completed.</p></div>
+        <Certificates/>
       </section>
 
       <section className="h-section h-contact" id="contact"><Contact/></section>
